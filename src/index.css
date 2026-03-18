@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* This is where you can force your luxury theme */
+@theme {
+  --color-primary: #d4af37; /* Gold */
+  --color-secondary: #1a1a1a; /* Dark */
+}
